@@ -1,4 +1,5 @@
-Welcome to the vevo-embed wiki!
+# Welcome to the vevo-embed wiki!
+Our Main Motto: play
 
 *MAJOR UPDATES*
 
