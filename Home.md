@@ -1,4 +1,7 @@
 # Welcome to the vevo-embed wiki!
+
+![Logo](https://i.imgur.com/DAGbQ1C.png)
+
 Our Main Motto: play
 
 *MAJOR UPDATES*
