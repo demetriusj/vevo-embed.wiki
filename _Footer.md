@@ -1,1 +1,1 @@
-Wiki created from someone at Horizons
+Wiki created by two people at Horizons
