@@ -18,3 +18,9 @@ update - a minor update
 ***
 
 sdf sdf sdf sdf - the first release
+
+***
+
+## Styling
+
+Demi doesn't follow conventions, make sure you don't space your keywords if you contribute
